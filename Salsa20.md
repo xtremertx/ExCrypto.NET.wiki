@@ -36,4 +36,4 @@ using(var salsa = SymmetricAlgorithm.Create("Salsa20"))
 ## Considerations
 * ChaCha20 provides better safety and is more advanced (features a new round function that increases diffusion and increases performance on some architectures).
 * Salsa8 (using 8-rounds) was slightly weakened by theoretical/demonstrated attacks, however it is still considered safe.
-* Usage of single pair of (key,nonce) is limited to 256GB and 1ZiB for IETF Salsa20 and Original Salsa20 respectively.
+* Usage of single pair of (key,nonce) must not be used to encrypt more than 256GB and 1ZiB (2^70 bytes) for IETF Salsa20 and Original Salsa20 respectively.
