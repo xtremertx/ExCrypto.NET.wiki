@@ -31,6 +31,9 @@ ChaCha20 and Salsa20, a synchronous stream ciphers; and Poly1305, a code authent
 ***
 ### Further reading
 <https://blog.cloudflare.com/do-the-chacha-better-mobile-performance-with-cryptography/><br />
+<https://tools.ietf.org/html/rfc7539><br />
 <https://tools.ietf.org/html/draft-nir-cfrg-chacha20-poly1305-06><br />
-<https://cr.yp.to/chacha/chacha-20080128.pdf>
+<https://cr.yp.to/chacha/chacha-20080128.pdf><br />
+<https://cr.yp.to/mac.html><br />
+<https://cr.yp.to/mac/poly1305-20050329.pdf><br />
 <https://www.ecrypt.eu.org/stream/salsa20p3.html>
