@@ -1,9 +1,9 @@
 ## Welcome to the ExCrypto.NET wiki!
 
-* Symmetric ciphers<br />
+* Symmetric stream ciphers<br />
     * [ChaCha](ChaCha20)<br />
     * [Salsa](Salsa20)<br />
-* Code authenticator
+* Message authentication code
     * [Poly 1305 OTK](Poly1305)
 
 ### What is ChaCha20, Salsa20 and Poly1305?
