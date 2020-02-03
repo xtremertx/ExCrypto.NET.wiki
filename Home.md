@@ -1,5 +1,9 @@
 ## Welcome to the ExCrypto.NET wiki!
 
+[ChaCha Cipher](ChaCha20)<br />
+[Salsa20 Cipher](Salsa20)<br />
+[Poly 1305 OTK](Poly1305)
+
 ### What is ChaCha20, Salsa20 and Poly1305?
 
 ChaCha20 and Salsa20, a synchronous stream ciphers; and Poly1305, a code authenticator. All three of these cryptographic primitives were invented by Professor Dan Bernstein (djb) back in 2008 and 2005. They have been thoroughly vetted by academia and battle tested in Chrome for over a year. 
