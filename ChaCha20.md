@@ -1,5 +1,25 @@
 ## Introduction
-It is a refinement of the Salsa20 algorithm, and uses a 256-bit key. I do recommende it as more secure variant over Salsa20.
+It is a refinement of the Salsa20 algorithm, and uses a 256-bit key. I do recommend it as a more secure variant over Salsa20.
+
+### Parameters
+* Key - secret key/passphrase using 256-bit<br />
+> 🔑 **Secret field.** The original algorithm also specified 128-bit keys.<br />
+* Nonce - a unique non-repeating number<br />
+> 📢 **Public field.** Bitness depends on the cipher variant. Does not need to be random, can be sequential.<br />
+* Counter - identifies a block to encipher/decipher<br />
+> 📢 **Public field.** Bitness depends on the cipher variant.<br />
+* Rounds - tradeoff between security and speed<br />
+> 📢 **Public field.** (recommended tradeoffs: 8 = speed, 12 = balanced, 20 = security). Implementation can handle 2^32.
+
+### Variants
+Currently there are three variants of ChaCha20 (_as of 2020_)
+
+* **ChaCha20** (256-bit key, 64-bit nonce, 64-bit counter)
+    > 🛈 First original version released by D. J. Bernstein (implemented)
+* **IETF ChaCha20** (256-bit key, 96-bit nonce, 32-bit counter)
+    > 🛈 IETF slightly tweaked version as RFC 7539 for networking (implemented)
+* **XChaCha20** (256-bit key, 192-bit nonce, 64-bit counter)
+    > 🛈 Another version released after original by D. J. Bernstein
 
 ## Usage
 ```c#
@@ -11,7 +31,8 @@ using(var chacha = SymmetricAlgorithm.Create("ChaCha20"))
 ## Safety
 1. Always try to use non-predictable randomly chosen key to improve security
 2. Remember that (key, nonce) pair must be unique; same nonce cannot be reused with same key and vice versa
-3. Encrypted ciphertext has same length as plaintext; (use it as advantage to pre-allocate buffers, some other alg. may require padding the output)
+3. Encrypted ciphertext has same length as plaintext; (use it as advantage to pre-allocate buffers in advance, some other algorithms may require you padding the output)
 
 ## Considerations
-* None at the moment
+* Salsa20 may be little faster on some platforms due to different core function.
+* Usage of single pair of (key,nonce) is limited to 256GB and 1ZiB for IETF ChaCha20 and Original ChaCha20.
