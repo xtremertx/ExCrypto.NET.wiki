@@ -4,8 +4,6 @@
 
 ChaCha20 and Salsa20, a synchronous stream ciphers; and Poly1305, a code authenticator. All three of these cryptographic primitives were invented by Professor Dan Bernstein (djb) back in 2008 and 2005. They have been thoroughly vetted by academia and battle tested in Chrome for over a year. 
 
-> The Poly1305 authenticator is designed to ensure that forged messages are rejected with a probability of 1-(n/(2^102)) for a 16n-byte message, even after sending 2^64 legitimate messages, so it is SUF-CMA in the terminology of [AE](http://cseweb.ucsd.edu/~mihir/papers/oem.html).
-
 ### Why should I prefer ChaCha20 over AES?
 * Intrinsically simpler than AES (easier to review and understand)
 * Easier to implement (less prone to errors)
@@ -13,7 +11,7 @@ ChaCha20 and Salsa20, a synchronous stream ciphers; and Poly1305, a code authent
 * Designed against side-channel attacks (Plain AES is vulnerable)
 * Has free key setup
 * Is a stream cipher by default (allowing random access over AES²)
-* Does not need padding³ the output over AES⁴
+* Does not need padding³ the output unlike AES⁴
 * Designed for performance without requiring HW instructions (AES-NI⁵)
 * Crypto analysed, not broken by any attack to this date
 * Adopted by IETF as RFC 7539 standart, used in SSH and TLS 1.3 Cipher Suites
