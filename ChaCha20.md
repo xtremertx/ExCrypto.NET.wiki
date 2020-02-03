@@ -35,4 +35,4 @@ using(var chacha = SymmetricAlgorithm.Create("ChaCha20"))
 
 ## Considerations
 * Salsa20 may be little faster on some platforms due to different core function.
-* Usage of single pair of (key,nonce) is limited to 256GB and 1ZiB for IETF ChaCha20 and Original ChaCha20.
+* Usage of single pair of (key,nonce) is limited to 256GB and 1ZiB for IETF ChaCha20 and Original ChaCha20 respectively.
