@@ -2,12 +2,8 @@
 
 ### What is ChaCha20, Salsa20 and Poly1305?
 
-ChaCha20
-It is a refinement of the Salsa20 algorithm, and uses a 256-bit key. Is is an enchanced and more secure variant.
-
 ChaCha20 and Salsa20, a synchronous stream ciphers; and Poly1305, a code authenticator. All three of these cryptographic primitives were invented by Professor Dan Bernstein (djb) back in 2008 and 2005. They have been thoroughly vetted by academia and battle tested in Chrome for over a year. 
 
-> The ChaCha20 cipher is designed to provide 256-bit security.<br />
 > The Poly1305 authenticator is designed to ensure that forged messages are rejected with a probability of 1-(n/(2^102)) for a 16n-byte message, even after sending 2^64 legitimate messages, so it is SUF-CMA in the terminology of [AE](http://cseweb.ucsd.edu/~mihir/papers/oem.html).
 
 ### Why should I prefer ChaCha20 over AES?
