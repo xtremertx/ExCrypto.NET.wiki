@@ -28,6 +28,9 @@ using(var chacha = SymmetricAlgorithm.Create("ChaCha20Rfc7539"))
  using(var ms = new MemoryStream())
  using (var cse = new CryptoStream(ms, chacha.CreateEncryptor(myKey, myNonce), CryptoStreamMode.Write))
  {
+   byte[] data = Encoding.UTF8.GetBytes("SecretMessage");
+   cse.Write(data, 0, data.Length);
+   cse.FlushFinalBlock();
  }
 }
 ```
