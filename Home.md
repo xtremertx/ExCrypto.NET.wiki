@@ -1,8 +1,10 @@
 ## Welcome to the ExCrypto.NET wiki!
 
-[ChaCha Cipher](ChaCha20)<br />
-[Salsa20 Cipher](Salsa20)<br />
-[Poly 1305 OTK](Poly1305)
+* Symmetric ciphers<br />
+    * [ChaCha](ChaCha20)<br />
+    * [Salsa](Salsa20)<br />
+* Code authenticator
+    * [Poly 1305 OTK](Poly1305)
 
 ### What is ChaCha20, Salsa20 and Poly1305?
 
