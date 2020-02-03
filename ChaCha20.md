@@ -23,9 +23,12 @@ Currently there are three variants of ChaCha20 (_as of 2020_)
 
 ## Usage
 ```c#
-using(var chacha = SymmetricAlgorithm.Create("ChaCha20"))
+using(var chacha = SymmetricAlgorithm.Create("ChaCha20Rfc7539"))
 {
-
+ using(var ms = new MemoryStream())
+ using (var cse = new CryptoStream(ms, chacha.CreateEncryptor(myKey, myNonce), CryptoStreamMode.Write))
+ {
+ }
 }
 ```
 ## Safety
