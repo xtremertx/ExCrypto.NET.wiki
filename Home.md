@@ -24,27 +24,6 @@ ChaCha20 and Salsa20, a synchronous stream ciphers; and Poly1305, a code authent
 > _⁴ AES-CTR does not require padding_<br />
 > _⁵ Instruction set for CPUs to support AES HW acceleration_
 
-### ChaCha parameters
-
-* Key - secret key/passphrase using 256-bit<br />
-> 🔑 **Secret field.** The original algorithm also specified 128-bit keys.<br />
-* Nonce - a unique non-repeating number<br />
-> 📢 **Public field.** Bitness depends on the cipher variant. Does not need to be random, can be sequential.<br />
-* Counter - identifies a block to encipher/decipher<br />
-> 📢 **Public field.** Bitness depends on the cipher variant.<br />
-* Rounds - tradeoff between security and speed<br />
-> 📢 **Public field.** (recommended tradeoffs: 8 = speed, 12 = balanced, 20 = security). Implementation can handle 2^32.
-
-### Chacha variants
-Currently there are three variants of ChaCha20 (_as of 2020_)
-
-* **ChaCha20** (256-bit key, 64-bit nonce, 64-bit counter)
-    > 🛈 First original version released by D. J. Bernstein (implemented)
-* **IETF ChaCha20** (256-bit key, 96-bit nonce, 32-bit counter)
-    > 🛈 IETF slightly tweaked version as RFC 7539 for networking (implemented)
-* **XChaCha20** (256-bit key, 192-bit nonce, 64-bit counter)
-    > 🛈 Another version released after original by D. J. Bernstein
-
 ***
 ### Further reading
 <https://blog.cloudflare.com/do-the-chacha-better-mobile-performance-with-cryptography/><br />
