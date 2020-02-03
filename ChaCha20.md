@@ -30,7 +30,8 @@ using(var chacha = SymmetricAlgorithm.Create("ChaCha20Rfc7539"))
  {
    byte[] data = Encoding.UTF8.GetBytes("SecretMessage");
    cse.Write(data, 0, data.Length);
-   cse.FlushFinalBlock();
+   if(cse.HasFlushedFinalBlock)
+      cse.FlushFinalBlock();
  }
 }
 ```
