@@ -6,7 +6,7 @@ It is a refinement of the Salsa20 algorithm, and uses a 256-bit key. I do recomm
 > 🔑 **Secret field.** The original algorithm also specified 128-bit keys.<br />
 * Nonce - a unique non-repeating number<br />
 > 📢 **Public field.** Bitness depends on the cipher variant. Does not need to be random, can be sequential.<br />
-* Counter - identifies a block to encipher/decipher<br />
+* Counter - identifies a block to encipher/decipher (random access)<br />
 > 📢 **Public field.** Bitness depends on the cipher variant.<br />
 * Rounds - tradeoff between security and speed<br />
 > 📢 **Public field.** (recommended tradeoffs: 8 = speed, 12 = balanced, 20 = security). Implementation can handle 2^32.
