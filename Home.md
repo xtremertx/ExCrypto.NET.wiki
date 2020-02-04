@@ -39,4 +39,5 @@ ChaCha20 and Salsa20, a synchronous stream ciphers; and Poly1305, a code authent
 <https://cr.yp.to/chacha/chacha-20080128.pdf><br />
 <https://cr.yp.to/mac.html><br />
 <https://cr.yp.to/mac/poly1305-20050329.pdf><br />
+<https://cr.yp.to/papers.html><br />
 <https://www.ecrypt.eu.org/stream/salsa20p3.html>
