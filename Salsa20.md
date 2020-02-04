@@ -33,7 +33,7 @@ using(var salsa = SymmetricAlgorithm.Create("Salsa20"))
 ## Safety
 1. Always try to use non-predictable randomly chosen key to improve security
 2. Remember that (key, nonce) pair must be unique; same nonce cannot be reused with same key and vice versa
-3. The nonce is short and thus generating it randomly can create possible collisions. It is recommended to increment the previous nonce instead of generating a random nonce every time a new stream is required. (general rule: 128-bit numbers and higher have very low to non-existent collision chance [Example](https://stackoverflow.com/questions/184869/are-guid-collisions-possible))
+3. The nonce is short and thus generating it randomly can create possible collisions. It is recommended to increment the previous nonce instead of generating a random nonce every time a new stream is required. (general rule: 128-bit numbers and higher have very low to non-existent collision chance. [Example](https://stackoverflow.com/questions/184869/are-guid-collisions-possible))
 4. A single given pair of a (key, nonce) allows to safely de/encrypt only up to 256GB and 1ZiB (2^70 bytes) for IETF Salsa20 and Original Salsa20 respectively.
 
 ## Considerations
