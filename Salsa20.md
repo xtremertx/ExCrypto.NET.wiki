@@ -1,6 +1,8 @@
 ## Introduction
 Originaly invented at 2005, evolved into ChaCha20.
 
+> Four attack papers by fourteen cryptanalysts ([25](https://cr.yp.to/snuffle/xsalsa-20110204.pdf#bib-2005/crowley), [27](https://cr.yp.to/snuffle/xsalsa-20110204.pdf#bib-2006/fischer), [42](https://cr.yp.to/snuffle/xsalsa-20110204.pdf#bib-2007/tsunoo),and [5](https://cr.yp.to/snuffle/xsalsa-20110204.pdf#bib-2007/aumasson-fse)) culminated in a 2^184-operation attack on Salsa20/7 and a 2^251-operation attack on Salsa20/8
+
 ### Parameters
 * Key - secret key/passphrase using 256-bit<br />
 > 🔑 **Secret field.** The original algorithm also specified 128-bit keys.<br />
@@ -36,5 +38,5 @@ using(var salsa = SymmetricAlgorithm.Create("Salsa20"))
 
 ## Considerations
 * ChaCha20 provides better safety and is more advanced (features a new round function that increases diffusion and increases performance on some architectures).
-* Salsa8 (using 8-rounds) was slightly weakened by theoretical/demonstrated attacks, however it is still considered safe (best attack difficulty: 2^.
+* Salsa8 (using 8-rounds) was slightly weakened by theoretical/demonstrated attacks, however it is still considered safe (best attack difficulty: 2^251-operations).
 * Encrypted ciphertext has same length as plaintext; (use it as advantage to pre-allocate buffers in advance, some other algorithms may require you padding the output)
