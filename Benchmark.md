@@ -52,3 +52,11 @@ Decryption speed: 133,264951754964 MB/s, 2,4012315 seconds/total. 320 MB/total
 Target 10: 1 op, 9653.9 ms, 9653928300 ns, 96539283 ticks, 9653928300 ns/op, 0.1 op/s
 // Benchmark finished
 ```
+
+Custom benchmark
+
+Running Poly1305 hashing benchmark
+Hashing speed: 56,1457467789624 MB/s, 2,8497261 seconds/total. 160 MB/total
+Running ChaCha20 enc/dec benchmark
+Encryption speed: 134,302674075362 MB/s, 2,3826778 seconds/total. 320 MB/total
+Decryption speed: 131,697236613346 MB/s, 2,4298156 seconds/total. 320 MB/total
