@@ -22,6 +22,8 @@ Currently there are three variants of ChaCha20 (_as of 2020_)
     > 🛈 Another version released after original by D. J. Bernstein
 
 ## Usage
+
+**Encryption (ChaCha20 using RFC 7539)**
 ```c#
 using(var chacha = SymmetricAlgorithm.Create("ChaCha20Rfc7539"))
 {
@@ -31,11 +33,33 @@ using(var chacha = SymmetricAlgorithm.Create("ChaCha20Rfc7539"))
    byte[] data = Encoding.UTF8.GetBytes("SecretMessage");
    cse.Write(data, 0, data.Length);
    
+   // Make sure to flush any remaining buffer content
    if(!cse.HasFlushedFinalBlock)
       cse.FlushFinalBlock();
+   
+   byte[] encryptedData = ms.ToArray();
  }
 }
 ```
+**Decryption (ChaCha20 original paper)**
+```c#
+using(var chacha = new ChaCha20())
+{
+ using(var ms = new MemoryStream())
+ using(var csd = new CryptoStream(ms, chacha.CreateDecryptor(myKey, myNonce), CryptoStreamMode.Read))
+ {
+   byte[] encryptedData = ...;
+   csd.Read(encryptedData, 0, encryptedData.Length);
+   
+   // Make sure to flush any remaining buffer content
+   if(!csd.HasFlushedFinalBlock)
+      csd.FlushFinalBlock();
+   
+   byte[] originalData = ms.ToArray();
+ }
+}
+```
+
 ## Safety
 1. Always try to use non-predictable randomly chosen key to improve security
 2. Remember that (key, nonce) pair must be unique; same nonce cannot be reused with same key and vice versa
