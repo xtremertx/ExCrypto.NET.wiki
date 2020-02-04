@@ -64,8 +64,9 @@ Decryption speed: 131,697236613346 MB/s, 2,4298156 seconds/total. 320 MB/total
 ```
 
 ### Note:
-Decryption on Salsa/Chacha is slightly slower than encryption, this is a normal behavior as encryption operations are little more efficient.
+_Decryption on Salsa/Chacha is slightly slower than encryption, this is a normal behavior as encryption operations are little more efficient._
 
+***
 I'm preparing multiple optimizations, mainly for ChaCha20.
 - Internal state can be accessed(read/store op) and represented as ulong[]. (to improve performance for 64-bit platforms)
 - We can unroll partially/fully core function to get little boost.
@@ -74,4 +75,4 @@ I'm preparing multiple optimizations, mainly for ChaCha20.
 - We can try pre-generate keystream material based on the message size and then xor all at once (both ops at batches)
 - We can possibly even pre-generate keystream material and cache it in memory (can attacker gain any insides?) and then finally xor keystream when requested (significant boost).
 
-Currently we need to improve Poly1305 from ref. implementation to vectorize (challenging even more than chacha) or at least use 64-bit instructions, because the gap between poly and Salsa/ChaCha is too big to be used efficiently in AEAD.
+We need to improve Poly1305 from ref. implementation to vectorized one (challenging) or at least use 64-bit instructions, because the gap between Poly1305 speed and symmetric ciphers is too big to be used efficiently in AEAD structure (~55MB/s vs. ~132MB/s.
