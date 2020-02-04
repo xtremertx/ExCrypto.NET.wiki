@@ -62,3 +62,15 @@ Running ChaCha20 enc/dec benchmark
 Encryption speed: 134,302674075362 MB/s, 2,3826778 seconds/total. 320 MB/total
 Decryption speed: 131,697236613346 MB/s, 2,4298156 seconds/total. 320 MB/total
 ```
+
+Note:
+
+I'm preparing multiple optimalizations, maily for ChaCha20.
+- Internal state can be accessed(read/store op) and represented as ulong[]. (to improve performance for 64bit platforms)
+- We can unroll partially/fully core function to get little boost.
+- Fully vectorize code (SSE, AVX)
+- Paralelize chacha to run multiple quater-round functions (each on different block)
+- We can try pre-generate keystream material based on the message size and then xor all at once (both ops at batches)
+- We can possibly even pre-generate keystream material and cache it in memory (can attacker gain any insides?) and then finally xor keystream when requsted (significant boost).
+
+Currently we need to improve Poly1305 from ref. implementation to vectorize (challenging even more than chacha) or at least use 64-bit instructions, because the gap between poly and chacha/salsa is too big to be used efficiently in AEAD.
