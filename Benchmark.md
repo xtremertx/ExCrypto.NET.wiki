@@ -63,8 +63,8 @@ Encryption speed: 134,302674075362 MB/s, 2,3826778 seconds/total. 320 MB/total
 Decryption speed: 131,697236613346 MB/s, 2,4298156 seconds/total. 320 MB/total
 ```
 
-Note:
-Description on Salsa/Chacha is slightly slower than encryption, this is a normal behavior as encryption operations are little more efficient.
+### Note:
+Decryption on Salsa/Chacha is slightly slower than encryption, this is a normal behavior as encryption operations are little more efficient.
 
 I'm preparing multiple optimizations, mainly for ChaCha20.
 - Internal state can be accessed(read/store op) and represented as ulong[]. (to improve performance for 64-bit platforms)
