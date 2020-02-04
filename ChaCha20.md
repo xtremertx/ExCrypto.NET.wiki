@@ -25,6 +25,7 @@ Currently there are three variants of ChaCha20 (_as of 2020_)
 
 **Encryption (ChaCha20 using RFC 7539)**
 ```c#
+// Multiple ways to initialize ChaCha.Create("ChaCha12") or new ChaCha8
 using(var chacha = SymmetricAlgorithm.Create("ChaCha20Rfc7539"))
 {
  using(var ms = new MemoryStream())
@@ -58,6 +59,15 @@ using(var chacha = new ChaCha20())
    byte[] originalData = ms.ToArray();
  }
 }
+```
+**Multiple ways to initialize** 
+```c#
+// Calling base class Create method
+var chacha = ChaCha.Create("ChaCha12");
+// Creating object directly
+var chacha = new ChaCha8();
+// Using SymmetricAlgorithm.Create for runtime creation
+var chacha = SymmetricAlgorithm.Create("ChaCha8Rfc7539");
 ```
 
 ## Safety
