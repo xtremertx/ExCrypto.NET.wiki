@@ -1,3 +1,5 @@
+## AMD Ryzen 7 3700X
+
 ```
 // BenchmarkDotNet=v0.7.5.0
 // OS=Microsoft Windows NT 6.2.9200.0
