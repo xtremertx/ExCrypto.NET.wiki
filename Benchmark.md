@@ -75,4 +75,4 @@ I'm preparing multiple optimizations, mainly for ChaCha20.
 - We can try pre-generate keystream material based on the message size and then xor all at once (both ops at batches)
 - We can possibly even pre-generate keystream material and cache it in memory (can attacker gain any insides?) and then finally xor keystream when requested (significant boost).
 
-We need to improve Poly1305 from ref. implementation to vectorized one (challenging) or at least use 64-bit instructions, because the gap between Poly1305 speed and symmetric ciphers is too big to be used efficiently in AEAD structure (~55MB/s vs. ~132MB/s.
+> **We need to improve Poly1305 from ref. implementation to vectorized one (challenging) or at least use 64-bit instructions, because the gap between Poly1305 speed and symmetric ciphers is too big to be used efficiently in AEAD structure (~55MB/s vs. ~132MB/s).**
