@@ -1,6 +1,6 @@
 ## AEAD
 
-Will be implemented.
+**Will be implemented.**
 
 Authenticated encryption and authenticated encryption with associated data.
 
