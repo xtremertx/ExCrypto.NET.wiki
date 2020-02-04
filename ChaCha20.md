@@ -63,11 +63,11 @@ using(var chacha = new ChaCha20())
 **Multiple ways to initialize** 
 ```c#
 // Calling base class Create method
-var chacha = ChaCha.Create("ChaCha12");
+ChaCha chacha = ChaCha.Create("ChaCha12");
 // Creating object directly
-var chacha = new ChaCha8();
+ChaCha8 chacha = new ChaCha8();
 // Using SymmetricAlgorithm.Create for runtime creation
-var chacha = SymmetricAlgorithm.Create("ChaCha8Rfc7539");
+SymmetricAlgorithm chacha = SymmetricAlgorithm.Create("ChaCha8Rfc7539");
 ```
 
 ## Safety
