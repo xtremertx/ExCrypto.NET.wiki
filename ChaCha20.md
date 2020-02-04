@@ -35,6 +35,7 @@ using(var chacha = SymmetricAlgorithm.Create("ChaCha20Rfc7539"))
    cse.Write(data, 0, data.Length);
    
    // Make sure to flush any remaining buffer content
+   // alternatively call Close()
    if(!cse.HasFlushedFinalBlock)
       cse.FlushFinalBlock();
    
@@ -53,6 +54,7 @@ using(var chacha = new ChaCha20())
    csd.Read(encryptedData, 0, encryptedData.Length);
    
    // Make sure to flush any remaining buffer content
+   // alternatively call Close()
    if(!csd.HasFlushedFinalBlock)
       csd.FlushFinalBlock();
    
