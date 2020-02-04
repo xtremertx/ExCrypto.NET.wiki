@@ -40,8 +40,8 @@ using(var chacha = SymmetricAlgorithm.Create("ChaCha20Rfc7539"))
 1. Always try to use non-predictable randomly chosen key to improve security
 2. Remember that (key, nonce) pair must be unique; same nonce cannot be reused with same key and vice versa
 3. The nonce is short and thus generating it randomly can create possible collisions. It is recommended to increment the previous nonce instead of generating a random nonce every time a new stream is required. (general rule: 128-bit numbers and higher have very low to no-existent collision chance)
-4. Encrypted ciphertext has same length as plaintext; (use it as advantage to pre-allocate buffers in advance, some other algorithms may require you padding the output)
+4. Single (key, nonce) pair must not be used to de/encrypt more than 256GB and 1ZiB (2^70 bytes) for IETF ChaCha20 and Original ChaCha20 respectively.
 
 ## Considerations
 * Salsa20 may be little faster on some platforms due to different core function.
-* Single (key, nonce) pair must not be used to de/encrypt more than 256GB and 1ZiB (2^70 bytes) for IETF ChaCha20 and Original ChaCha20 respectively.
+* Encrypted ciphertext has same length as plaintext; (use it as advantage to pre-allocate buffers in advance, some other algorithms may require you padding the output)
