@@ -10,7 +10,7 @@
 
 ### What is ChaCha20, Salsa20 and Poly1305?
 
-ChaCha20 and Salsa20, a synchronous stream ciphers; and Poly1305, a code authenticator. All three of these cryptographic primitives were invented by Professor Dan Bernstein (djb) back in 2008 and 2005. They have been thoroughly vetted by academia and battle tested in Chrome for over a year. 
+ChaCha20 and Salsa20, a symmetric stream ciphers; and Poly1305, a code authenticator. All three of these cryptographic primitives were invented by Professor Dan Bernstein (djb) back in 2008 and 2005, respectively. They have been thoroughly vetted by academia and battle tested in Chrome for over a year.
 
 ### Why should I prefer ChaCha20 over AES?
 * Intrinsically simpler than AES (easier to review and understand)
