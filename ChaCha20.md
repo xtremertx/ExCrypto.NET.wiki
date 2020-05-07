@@ -79,5 +79,5 @@ SymmetricAlgorithm chacha = SymmetricAlgorithm.Create("ChaCha8Rfc7539");
 4. A single given pair of a (key, nonce) allows to safely de/encrypt only up to 256GB and 1ZiB (2^70 bytes) for IETF ChaCha20 and Original ChaCha20 respectively.
 
 ## Considerations
-* Salsa20 may be little faster on some platforms due to different core function.
+* Salsa20 may be slightly faster on some platforms due to different core function.
 * Encrypted ciphertext has same length as plaintext; (use it as advantage to pre-allocate buffers in advance, some other algorithms may require you padding the output)
