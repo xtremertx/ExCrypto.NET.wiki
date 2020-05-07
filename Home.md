@@ -6,7 +6,7 @@
 * Message authentication code
     * [Poly 1305 OTK](Poly1305)
 
-> AEAD is a better solution then directly using any of the listed algorithms; it ensures better integrity and can prevent errors.
+> [AEAD](https://en.wikipedia.org/wiki/Authenticated_encryption) is a better solution then directly using any of the listed algorithms; it ensures better integrity and can prevent errors.
 
 ### What is ChaCha20, Salsa20 and Poly1305?
 
@@ -29,6 +29,10 @@ ChaCha20 and Salsa20, a symmetric stream ciphers; and Poly1305, a code authentic
 > _³ In order to keep the ciphertext the same length as the plaintext_<br />
 > _⁴ AES-CTR does not require padding_<br />
 > _⁵ Instruction set for CPUs to support AES HW acceleration_
+
+### Can Quantum machines break symmetric ciphers?
+
+They are just more efficient than normal machines. However best known attack on a safe 256-bit symmetric cipher would still require 2^128 operations using brute-force attack to break it (find key). So answer is no, not a chance...
 
 ***
 ### Further reading
