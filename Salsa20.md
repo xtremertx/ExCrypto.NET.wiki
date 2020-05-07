@@ -38,5 +38,5 @@ using(var salsa = SymmetricAlgorithm.Create("Salsa20"))
 
 ## Considerations
 * ChaCha20 provides better safety and is more advanced (features a new round function that increases diffusion and increases performance on some architectures).
-* Salsa20/8 (using 8-rounds) was slightly weakened by theoretical/demonstrated attacks, however it is still considered safe (best attack difficulty: 2^251-operations).
+* Salsa20/8 (using 8-rounds) was slightly weakened by theoretical/demonstrated attacks, however it is still considered safe (best attack difficulty: 2^251-operations, not a chance).
 * Encrypted ciphertext has same length as plaintext; (use it as advantage to pre-allocate buffers in advance, some other algorithms may require you padding the output)
