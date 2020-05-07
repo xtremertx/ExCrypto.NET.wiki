@@ -32,7 +32,7 @@ ChaCha20 and Salsa20, a symmetric stream ciphers; and Poly1305, a code authentic
 
 ### Can Quantum machines break symmetric ciphers?
 
-They are just more efficient than normal machines. However best known attack on a safe 256-bit symmetric cipher would still require 2^128 operations using brute-force attack to break it (find key). So answer is no, not a chance...
+They are just more efficient in some calculations than normal machines as they can exploit specific features of quantum computing. However best known attack on a safe 256-bit symmetric cipher would still require ~2^128 operations (which is considered a lot) using brute-force attack to break it. So answer is no, not a chance...
 
 ***
 ### Further reading
