@@ -1,0 +1,21 @@
+## Overview of interesting notes (this may come in handy).
+
+### Additional intel about ChaCha/Salsa ciphers
+
+Under the hood ChaCha20 is a 512 bit hash function (64b block) with a 256 bit key (8 * 32b), running in CTR mode to get a stream cipher. It is not a block cipher.
+
+The core of Salsa20 is a very simple hash function designed to be fast and flexible for multiple constructions. Bernstein designed the stream cipher we all know based on it, and also Rumba20, which is a more tradition collision-resistant cryptographic hash. Designing ciphers out of hash functions has been a research interest of Bernstein's since the 1990s, when hash functions were approved for export but ciphers not.
+
+### How can ChaCha/Salsa exploit parallelism?
+
+Being a stream cipher you can also precompute the keystream for a given block (using a different counter). ARX scheme allows to be vectorized using SEE/AVX/AVX2, some sections of code can also be carried out simultaneously by multiple CPU cores.
+
+### Random access
+
+To get the part of the stream you want, you just generate the block you need (they're all the same, only the counter changes), then encrypt it. No need to generate all previous blocks.
+
+### Initial counter
+
+A 32-bit initial counter. This can be set to any number, but will usually be zero or one. It makes sense to use 1 if we use the zero block for something else, such as generating a one-time authenticator key as part of an AEAD algorithm.
+
+
