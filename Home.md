@@ -32,7 +32,11 @@ ChaCha20 and Salsa20, a symmetric stream ciphers; and Poly1305, a code authentic
 
 ### Can Quantum machines break symmetric ciphers?
 
-They are just more efficient in some calculations than normal machines as they can exploit specific features of quantum computing. However best known attack on a safe 256-bit symmetric cipher would still require ~2^128 operations (which is considered a lot) using brute-force attack to break it. So answer is no, not a chance...
+They are just more efficient in some calculations than normal machines as they can exploit specific features of quantum computing. However best known attack (_Grover’s algorithm_) on a safe 256-bit symmetric cipher would still require ~2^128 operations (which is considered a lot) using brute-force attack to break it. So answer is no, not a chance...
+
+> Symmetric block ciphers and stream ciphers tend to use highly non-linear components which destroy any useful relations between inputs/outputs.
+
+> Any quantum solution to the problem needs to evaluate the function ![equation](http://www.sciweavers.org/tex2img.php?eq=%20%5COmega%20%20%28%5Csqrt%7BN%7D%29&bc=White&fc=Black&im=png&fs=12&ff=arev&edit=0) times, so Grover's algorithm is asymptotically optimal.
 
 ***
 ### Further reading
@@ -45,4 +49,5 @@ They are just more efficient in some calculations than normal machines as they c
 <https://cr.yp.to/mac/poly1305-20050329.pdf><br />
 <https://cr.yp.to/mac.html><br />
 <https://cr.yp.to/papers.html><br />
-<https://www.ecrypt.eu.org/stream/salsa20p3.html>
+<https://www.ecrypt.eu.org/stream/salsa20p3.html><br />
+<https://crypto.stackexchange.com/questions/58056/quantum-resistance-characteristics-why-symmetric#58067>
