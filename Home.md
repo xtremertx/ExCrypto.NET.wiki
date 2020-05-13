@@ -50,4 +50,5 @@ They are just more efficient in some calculations than normal machines as they c
 <https://cr.yp.to/mac.html><br />
 <https://cr.yp.to/papers.html><br />
 <https://www.ecrypt.eu.org/stream/salsa20p3.html><br />
+<https://eprint.iacr.org/2013/759.pdf><br />
 <https://crypto.stackexchange.com/questions/58056/quantum-resistance-characteristics-why-symmetric#58067>
