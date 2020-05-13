@@ -36,7 +36,7 @@ They are just more efficient in some calculations than normal machines as they c
 
 > Symmetric block ciphers and stream ciphers tend to use highly non-linear components which destroy any useful relations between inputs/outputs.
 
-> Any quantum solution to the problem needs to evaluate the function ![omega sqrt(N)](http://www.sciweavers.org/tex2img.php?eq=%20%5COmega%20%20%28%5Csqrt%7BN%7D%29&bc=White&fc=Black&im=png&fs=12&ff=arev&edit=0) times, so Grover's algorithm is asymptotically optimal.
+> Any quantum solution to the problem needs to evaluate the function ![Ω(sqrt(N))](http://www.sciweavers.org/tex2img.php?eq=%20%5COmega%20%20%28%5Csqrt%7BN%7D%29&bc=White&fc=Black&im=png&fs=12&ff=arev&edit=0) times, so Grover's algorithm is asymptotically optimal.
 
 ***
 ### Further reading
