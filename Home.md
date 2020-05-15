@@ -44,6 +44,7 @@ They are just more efficient in some calculations than normal machines as they c
 <https://tools.ietf.org/html/rfc7539><br />
 <https://tools.ietf.org/html/rfc8439><br />
 <https://tools.ietf.org/html/draft-nir-cfrg-chacha20-poly1305-06><br />
+<http://cr.yp.to/snuffle/salsafamily-20071225.pdf><br />
 <https://cr.yp.to/chacha/chacha-20080128.pdf><br />
 <https://cr.yp.to/snuffle/xsalsa-20110204.pdf><br />
 <https://cr.yp.to/mac/poly1305-20050329.pdf><br />
