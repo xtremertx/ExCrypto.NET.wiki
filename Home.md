@@ -16,13 +16,13 @@ ChaCha20 and Salsa20, a symmetric stream ciphers; and Poly1305, a code authentic
 * Intrinsically simpler than AES (easier to review and understand)
 * Easier to implement (less prone to errors)
 * As an ARX¹ design, doesn't need S-boxes, and so doesn't leave a cache footprint (cache-timing attacks)
-* Designed against side-channel attacks (Plain AES is vulnerable)
+* Designed against side-channel attacks (AES without using AES-NI is vulnerable)
 * Has free key setup
 * Is a stream cipher by default (allowing random access over AES²)
 * Does not need padding³ the output unlike AES⁴
 * Designed for performance without requiring HW instructions (AES-NI⁵)
 * Crypto analysed, not broken by any attack to this date
-* Adopted by IETF as RFC 7539 standart, used in SSH and TLS 1.3 Cipher Suites
+* Adopted by IETF as RFC 7539 (obsolete), RFC 8439 standart, used in SSH and TLS 1.3 Cipher Suites, Microsoft added support for ChaCha20 in Windows 10.
 
 > _¹ Addition-Rotation-Xor_<br />
 > _² AES-CTR supports random access_<br />
