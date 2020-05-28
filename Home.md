@@ -6,7 +6,7 @@
 * Message authentication code
     * [Poly 1305 OTK](Poly1305)
 
-> [AEAD](https://en.wikipedia.org/wiki/Authenticated_encryption) is a better solution then directly using any of the listed algorithms; it ensures better integrity and can prevent errors.
+> [AEAD](https://en.wikipedia.org/wiki/Authenticated_encryption) is a better solution then directly using any of the listed algorithms; it ensures better integrity and can prevent developer errors.
 
 ### What is ChaCha20, Salsa20 and Poly1305?
 
