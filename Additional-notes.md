@@ -24,6 +24,6 @@ A 32-bit initial counter. This can be set to any number, but will usually be zer
 
 A further argument against S-box lookups is that, on most platforms, they are vulnerable to timing attacks. NIST’s statement to the contrary in [19, Section 3.6.2] (table lookup is “not vulnerable to timing attacks”) is erroneous. It is extremely difficult to work around this problem without sacrificing a tremendous amount of speed.
 
-### Nice talk about PQC and Quantum crypto
+### Nice talk about PQC (Post-quantum crypto) and Quantum crypto
 <https://www.isara.com/resources/what-is-quantum-safe.html><br />
 <https://www.isara.com/blog-posts/qkd-qsc-becoming-quantum-ready.html>
